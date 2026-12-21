@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://www.colokeo.fr/sitemap.xml
+
+Sitemap: https://colokeo.fr/sitemap.xml
