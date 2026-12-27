@@ -56,3 +56,5 @@
 @media(max-width:800px){#produit .directory a:last-child{grid-column:1/-1}#produit .directory img{height:200px}}
 @media(max-width:540px){#produit .directory{grid-template-columns:minmax(0,1fr)}#produit .directory a,#produit .directory a:last-child{grid-column:auto}#produit .directory img{width:calc(100% + 16px)}}
 @media(max-width:800px){.tiles.gains{grid-template-columns:minmax(0,1fr)}}
+/* Présentation verticale (téléphone) */
+.video-large{max-width:360px}.video-large video{aspect-ratio:9/16}
