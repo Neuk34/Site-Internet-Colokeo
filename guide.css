@@ -1,4 +1,4 @@
-/* Guide « Départ d’un colocataire » : calculateur, tableau et étapes. */
+/* Guides « Départ d’un colocataire » et « Dépôt de garantie » : calculateur, tableau et étapes. */
 .guide-hero{align-items:start}
 .calc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(18px,2.6vw,28px);display:grid;gap:18px;min-width:0}
 .calc h2{font-size:22px;line-height:1.2;margin:0}
@@ -6,7 +6,10 @@
 .calc legend,.calc .champ>label{padding:0;margin-bottom:8px;font-weight:700;font-size:15px;color:var(--ink);display:block}
 .calc .choix{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.4;color:var(--ink);cursor:pointer}
 .calc .choix input{width:18px;height:18px;margin:2px 0 0;flex:none;accent-color:var(--tone)}
-.calc input[type=date]{font:inherit;font-size:16px;color:var(--ink);background:#fff;width:100%;max-width:240px;min-height:44px;padding:8px 12px;border:1px solid #8292aa;border-radius:10px}
+.calc-detail{display:grid;gap:18px;min-width:0}
+.calc-detail[hidden]{display:none}
+.calc .champ>label span{font-weight:400;color:var(--muted)}
+.calc input[type=date],.calc input[type=text]{font:inherit;font-size:16px;color:var(--ink);background:#fff;width:100%;max-width:240px;min-height:44px;padding:8px 12px;border:1px solid #8292aa;border-radius:10px}
 .calc input:focus-visible{outline:3px solid var(--tone);outline-offset:2px}
 .calc-resultat{background:var(--wash);border-radius:14px;padding:18px}
 .calc-resultat p{margin:0;font-size:15px;color:var(--ink)}
