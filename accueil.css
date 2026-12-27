@@ -54,13 +54,14 @@
 @media(min-width:801px){#produit .directory a:nth-child(n+3):nth-child(-n+5){grid-column:span 2}#produit .directory a:nth-child(n+3):nth-child(-n+5) img{height:230px}}
 @media(max-width:800px){#produit .directory a:last-child{grid-column:1/-1}#produit .directory img{height:200px}}
 @media(max-width:540px){#produit .directory{grid-template-columns:minmax(0,1fr)}#produit .directory a,#produit .directory a:last-child{grid-column:auto}#produit .directory img{width:calc(100% + 16px)}}
-@media(max-width:800px){.tiles.gains{grid-template-columns:minmax(0,1fr)}}
-/* Bénéfices à gauche, vidéo verticale à droite */
-.benefices{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:clamp(32px,6vw,96px);align-items:center;padding-block:72px}
-.benefices h2{font-size:clamp(28px,2.7vw,38px)}
-.gains{display:grid;margin-top:36px}.gains article{border-top:1px solid var(--line);padding:22px 0}.gains article:last-child{padding-bottom:0}.gains h3{margin-bottom:8px}.gains p{max-width:58ch}
-.benefices-video{scroll-margin-top:100px}.benefices-video h3{margin-bottom:14px}
-.video-large{max-width:340px;margin:0}.video-large video{aspect-ratio:9/16}.video-large+.note{text-align:left}
-@media(max-width:800px){.benefices{grid-template-columns:minmax(0,1fr);padding-block:44px}.benefices-video{width:100%;max-width:340px;margin-inline:auto}}
+/* Vidéo verticale centrée, puis trois bénéfices côte à côte */
+.accueil-video{scroll-margin-top:80px}.accueil-video h2{text-align:center;margin-bottom:28px}
+.video-large{max-width:340px;margin:0 auto}.video-large video{aspect-ratio:9/16}
+.benefices{padding-block:72px}
+.gains{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,44px);margin-top:44px}
+.gains article{border-top:2px solid var(--ink);padding-top:24px}
+.gains svg{display:block;box-sizing:border-box;width:44px;height:44px;padding:10px;margin-bottom:20px;border-radius:12px;background:var(--mint);fill:none;stroke:#045840;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.gains h3{margin-bottom:10px;font-size:clamp(18px,1.45vw,21px);text-wrap:balance}
+@media(max-width:800px){.benefices{padding-block:44px}.gains{grid-template-columns:minmax(0,1fr);gap:32px;margin-top:32px}}
 
 @media(max-width:540px){main .button{padding-inline:12px;text-align:center;justify-content:center}}
