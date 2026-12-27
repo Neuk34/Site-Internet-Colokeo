@@ -6,3 +6,8 @@
 .invitation{display:inline-block;padding:12px 0;margin:-12px 0;font-weight:700;white-space:nowrap}
 .closing .invitation{color:#fff}
 .video-large{max-width:920px;margin:26px auto 0}.video-large video{display:block;width:100%;height:auto;aspect-ratio:16/9;border:1px solid var(--line);border-radius:var(--radius);background:#f4f8fc}.video-large+.note{margin-bottom:0;text-align:center}
+/* Extraits : une partie de l'écran, à une taille lisible. Le lien ouvre la capture entière. */
+.capture.extrait img{aspect-ratio:auto;height:auto;display:block}
+.case-row{gap:clamp(24px,4vw,60px);padding:clamp(35px,4.5vw,64px) 0}
+.faq details{max-width:none}
+@media(min-width:801px){.case-row:nth-of-type(even):not(.large){grid-template-columns:1.15fr 1fr}.case-row:nth-of-type(even):not(.large)>figure{order:-1}.case-row.large{grid-template-columns:1fr}.case-row.large>div{max-width:680px}}
