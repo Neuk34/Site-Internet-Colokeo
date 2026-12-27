@@ -4,3 +4,4 @@
 
 .invitation{display:inline-block;padding:12px 0;margin:-12px 0;font-weight:700;white-space:nowrap}
 .closing .invitation{color:#fff}
+.video-large{max-width:920px;margin:26px auto 0}.video-large video{display:block;width:100%;height:auto;aspect-ratio:16/9;border:1px solid var(--line);border-radius:var(--radius);background:#f4f8fc}.video-large+.note{margin-bottom:0;text-align:center}
