@@ -18,8 +18,8 @@
 .tel img{width:100%;border:7px solid var(--ink);border-radius:36px;background:var(--bg)}
 .tel.vous img{border-width:8px;border-radius:42px;box-shadow:0 24px 60px #071c5033}
 .suite{padding-block:72px 56px}
-.suite-texte{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px 56px;align-items:end;margin-bottom:32px}
-.suite-texte p:first-child{font-size:clamp(20px,2vw,26px);line-height:1.4;color:var(--ink);text-wrap:pretty}
+.suite-texte{max-width:760px;margin-bottom:36px}.suite-texte h2{font-size:clamp(28px,2.7vw,38px)}
+.suite-texte p{text-wrap:pretty}.suite-texte .suite-portails{margin:16px 0 8px;font-size:clamp(18px,1.5vw,20px);line-height:1.45;color:var(--ink)}
 .suite .capture{max-width:none}
 .suite .capture img{aspect-ratio:auto}
 @media(max-width:1000px){
@@ -31,7 +31,7 @@
 }
 @media(max-width:800px){
 .suite{padding-block:44px}
-.suite-texte{grid-template-columns:minmax(0,1fr)}
+.suite-texte{margin-bottom:28px}
 }
 @media(max-width:540px){
 .haut{--t:52vw}
