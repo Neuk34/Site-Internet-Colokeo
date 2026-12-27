@@ -104,3 +104,9 @@ branche `main`, dossier `/`, domaine `colokeo.fr`, HTTPS activé.
 Les trois points de douleur et leurs réponses demandés ont été ajoutés avant
 publication. Aucun déploiement de Colokéo-SaaS ni changement des données réelles
 n’est nécessaire.
+
+## Extraits
+
+`assets/demo/extraits/` contient la partie lisible de chaque capture. Les blocs
+et les cartes affichent l’extrait ; « Agrandir » ouvre la capture entière.
+Refaire l’extrait quand la capture change.

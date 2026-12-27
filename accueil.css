@@ -45,3 +45,14 @@
 .tel img{border-width:5px;border-radius:24px}
 .tel.vous img{border-width:6px;border-radius:32px}
 }
+.gains{gap:clamp(20px,3vw,44px)}.gains article{background:none;border:0;border-top:2px solid var(--ink);border-radius:0;padding:20px 0 0}
+#produit .directory{grid-template-columns:repeat(6,minmax(0,1fr))}
+#produit .directory a{grid-column:span 3;display:flex;flex-direction:column;overflow:hidden;padding-bottom:0}
+#produit .directory a>p{max-width:46ch}
+#produit .directory a>span{margin-bottom:20px}
+#produit .directory img{width:calc(100% + 22px);max-width:none;height:290px;margin-top:auto;object-fit:cover;object-position:left top;border:1px solid var(--line);border-width:1px 0 0 1px;border-radius:12px 0 0 0;box-shadow:0 -6px 24px #071c500d}
+@media(min-width:901px){.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(28px,5vw,80px);align-items:start}.faq-liste details:first-child{padding-top:0}}
+@media(min-width:801px){#produit .directory a:nth-child(n+3):nth-child(-n+5){grid-column:span 2}#produit .directory a:nth-child(n+3):nth-child(-n+5) img{height:230px}}
+@media(max-width:800px){#produit .directory a:last-child{grid-column:1/-1}#produit .directory img{height:200px}}
+@media(max-width:540px){#produit .directory{grid-template-columns:minmax(0,1fr)}#produit .directory a,#produit .directory a:last-child{grid-column:auto}#produit .directory img{width:calc(100% + 16px)}}
+@media(max-width:800px){.tiles.gains{grid-template-columns:minmax(0,1fr)}}
