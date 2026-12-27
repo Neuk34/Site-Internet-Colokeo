@@ -1,6 +1,4 @@
 /* Haut de l’accueil. Toute la scène des téléphones découle de --t, la largeur de celui du milieu. */
-@font-face{font-family:Geist;src:url(assets/fonts/geist-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
-body{font-family:Geist,Arial,"Helvetica Neue",sans-serif}
 .haut{--t:clamp(212px,20.6vw,268px);background:var(--blue-soft);overflow:hidden;overflow:clip}
 .haut-grille{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,3vw,48px);align-items:center}
 .haut-texte{padding-block:48px}
