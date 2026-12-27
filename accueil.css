@@ -45,7 +45,6 @@
 .tel img{border-width:5px;border-radius:24px}
 .tel.vous img{border-width:6px;border-radius:32px}
 }
-.gains{gap:clamp(20px,3vw,44px)}.gains article{background:none;border:0;border-top:2px solid var(--ink);border-radius:0;padding:20px 0 0}
 #produit .directory{grid-template-columns:repeat(6,minmax(0,1fr))}
 #produit .directory a{grid-column:span 3;display:flex;flex-direction:column;overflow:hidden;padding-bottom:0}
 #produit .directory a>p{max-width:46ch}
@@ -56,5 +55,12 @@
 @media(max-width:800px){#produit .directory a:last-child{grid-column:1/-1}#produit .directory img{height:200px}}
 @media(max-width:540px){#produit .directory{grid-template-columns:minmax(0,1fr)}#produit .directory a,#produit .directory a:last-child{grid-column:auto}#produit .directory img{width:calc(100% + 16px)}}
 @media(max-width:800px){.tiles.gains{grid-template-columns:minmax(0,1fr)}}
-/* Présentation verticale (téléphone) */
-.video-large{max-width:360px}.video-large video{aspect-ratio:9/16}
+/* Bénéfices à gauche, vidéo verticale à droite */
+.benefices{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:clamp(32px,6vw,96px);align-items:center;padding-block:72px}
+.benefices h2{font-size:clamp(28px,2.7vw,38px)}
+.gains{display:grid;margin-top:36px}.gains article{border-top:1px solid var(--line);padding:22px 0}.gains article:last-child{padding-bottom:0}.gains h3{margin-bottom:8px}.gains p{max-width:58ch}
+.benefices-video{scroll-margin-top:100px}.benefices-video h3{margin-bottom:14px}
+.video-large{max-width:340px;margin:0}.video-large video{aspect-ratio:9/16}.video-large+.note{text-align:left}
+@media(max-width:800px){.benefices{grid-template-columns:minmax(0,1fr);padding-block:44px}.benefices-video{width:100%;max-width:340px;margin-inline:auto}}
+
+@media(max-width:540px){main .button{padding-inline:12px;text-align:center;justify-content:center}}
