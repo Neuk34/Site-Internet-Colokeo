@@ -55,13 +55,14 @@
 @media(max-width:800px){#produit .directory a:last-child{grid-column:1/-1}#produit .directory img{height:200px}}
 @media(max-width:540px){#produit .directory{grid-template-columns:minmax(0,1fr)}#produit .directory a,#produit .directory a:last-child{grid-column:auto}#produit .directory img{width:calc(100% + 16px)}}
 /* Vidéo verticale centrée, puis trois bénéfices côte à côte */
-.accueil-video{scroll-margin-top:80px}.accueil-video h2{text-align:center;margin-bottom:28px}
-.video-large{max-width:340px;margin:0 auto}.video-large video{aspect-ratio:9/16}
+.accueil-video{scroll-margin-top:80px}.accueil-video{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:clamp(32px,6vw,96px);align-items:center}.accueil-video h2{margin-bottom:20px;text-wrap:balance}
+.video-intro{max-width:600px}.video-intro ul{margin:24px 0 0;padding:0;list-style:none}.video-intro li{padding:14px 0;border-top:1px solid var(--line);color:var(--ink);font-weight:600;text-wrap:balance}
+.video-large{width:100%;max-width:340px;margin:0 auto}.video-large video{aspect-ratio:9/16}
 .benefices{padding-block:72px}
 .gains{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,44px);margin-top:44px}
 .gains article{border-top:2px solid var(--ink);padding-top:24px}
 .gains svg{display:block;box-sizing:border-box;width:44px;height:44px;padding:10px;margin-bottom:20px;border-radius:12px;background:var(--mint);fill:none;stroke:#045840;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .gains h3{margin-bottom:10px;font-size:clamp(18px,1.45vw,21px);text-wrap:balance}
-@media(max-width:800px){.benefices{padding-block:44px}.gains{grid-template-columns:minmax(0,1fr);gap:32px;margin-top:32px}}
+@media(max-width:800px){.accueil-video{grid-template-columns:minmax(0,1fr)}.benefices{padding-block:44px}.gains{grid-template-columns:minmax(0,1fr);gap:32px;margin-top:32px}}
 
 @media(max-width:540px){main .button{padding-inline:12px;text-align:center;justify-content:center}}
