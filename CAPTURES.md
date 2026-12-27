@@ -1,3 +1,20 @@
+# Mise à jour des captures — 27 décembre 2026
+
+Les 28 vues ordinateur (`assets/demo/`) et les 19 vues téléphone
+(`assets/telephone/`) ont été refaites depuis l’application à la révision
+`97c87dc`, avec Playwright, sur le jeu fictif chargé **localement**
+(`127.0.0.1`). Aucune donnée ni connexion de production.
+
+- Ordinateur : 1440 × 1000. Téléphone : 390 × 844, facteur 2.
+- WebP sans perte, égalité des pixels avec le PNG vérifiée.
+- Masqués avant capture : bouton « Deploy » et pied de page technique ;
+  le lien d’annonce est flouté.
+- Nouvelles vues : `candidat-echanges`, `bailleur-echanges`.
+- Les pages appellent ces images avec `?v=3`.
+
+Les captures du 16 octobre décrites ci-dessous restent dans
+`assets/screens/demo-20261016/`.
+
 # Captures réelles du jeu de démonstration — 16 octobre 2026
 
 Les 17 pages ont été ouvertes avec Playwright et les helpers de
